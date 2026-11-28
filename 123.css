@@ -1,0 +1,41 @@
+
+#quiz{
+    max-width: 600px;
+    max-height: 300px;
+    margin: 0 auto;
+    padding: 20px;
+}
+#question{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+#options{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+#options .option{               
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;      
+    background-color: aliceblue;
+    cursor: pointer;
+}
+#next-btn{                       
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#next-btn:disabled{              
+    display: none;
+}
+#result{                         
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.option.disabled { pointer-events: none; }  
+.option.correct  { background-color: #c8e6c9; }
+.option.wrong    { background-color: #ffcdd2; }
